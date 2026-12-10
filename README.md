@@ -1,3 +1,13 @@
+<p align="right">
+  <img src="./assets/flags/us.svg" width="16" align="absmiddle" alt="EN" /> <strong>EN</strong>
+  &nbsp;·&nbsp;
+  <a href="./README.pt-BR.md"><img src="./assets/flags/br.svg" width="16" align="absmiddle" alt="PT-BR" /> PT-BR</a>
+  &nbsp;·&nbsp;
+  <a href="./README.ja.md"><img src="./assets/flags/jp.svg" width="16" align="absmiddle" alt="日本語" /> 日本語</a>
+  &nbsp;·&nbsp;
+  <a href="./README.zh-CN.md"><img src="./assets/flags/cn.svg" width="16" align="absmiddle" alt="中文" /> 中文</a>
+</p>
+
 # fala-dictate
 
 **Global push-to-toggle voice dictation for Windows in a single Python file — ~20 MB RAM, 0% idle CPU, zero Electron.**
