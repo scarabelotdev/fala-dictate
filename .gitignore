@@ -1,0 +1,8 @@
+.env
+*.pid
+*.log
+mode.txt
+__pycache__/
+*.py[cod]
+.venv/
+venv/
